@@ -19,6 +19,7 @@
 - Canvas creator
 - Bookmarks
 - Timesheet
+- Turnazione e postazione
 
 # Subtools
 Are shared blocks of functionalies your tool could provide or consume.
