@@ -18,6 +18,7 @@
 - HotKeys mapper
 - Canvas creator
 - Bookmarks
+- Timesheet
 
 # Subtools
 Are shared blocks of functionalies your tool could provide or consume.
